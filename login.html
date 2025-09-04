@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+
+git init 
+git add .
+git commit -m "gigit"
+git branch -M main 
+git remote add origin 
+git push -u origin main 
+
+
+git checkout -b fitur
+echo isi > text.html
+git add text.html
+git commit -m file
+git push -u origin fitur
+git checkout main
+git pull origin main
+git merge fitur
+git push origin main
